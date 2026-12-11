@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/*.db
+
+# Node
+node_modules/
+dist/
+.DS_Store

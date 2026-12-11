@@ -1,0 +1,110 @@
+[
+  {
+    "id": "IPC-420-BNS-318",
+    "statute": "Indian Penal Code (IPC) / Bharatiya Nyaya Sanhita (BNS)",
+    "section": "Section 420 IPC / Section 318(4) BNS",
+    "title": "Cheating and dishonestly inducing delivery of property",
+    "content": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. Essential ingredients: (1) Deception of any person; (2) Fraudulently or dishonestly inducing that person to deliver property or consent to retention of property; (3) Mens rea (fraudulent intent) existing at the inception of the transaction.",
+    "citations": ["State of Kerala v. A. Pareed Pillai (1972) 3 SCC 661", "Hridaya Ranjan Prasad Verma v. State of Bihar (2000) 4 SCC 168"],
+    "keywords": ["cheating", "fraud", "dishonest inducement", "delivery of property", "mens rea", "valuable security", "420", "318"]
+  },
+  {
+    "id": "IPC-405-406-BNS-316",
+    "statute": "Indian Penal Code (IPC) / Bharatiya Nyaya Sanhita (BNS)",
+    "section": "Section 405 & 406 IPC / Section 316 BNS",
+    "title": "Criminal Breach of Trust and Punishment",
+    "content": "Whoever, being in any manner entrusted with property, or with any dominion over property, dishonestly misappropriates or converts to his own use that property, or dishonestly uses or disposes of that property in violation of any direction of law prescribing the mode in which such trust is to be discharged, or of any legal contract, express or implied, which he has made touching the discharge of such trust, or wilfully suffers any other person so to do, commits criminal breach of trust. Essential ingredients: (1) Entrusting any person with property or dominion over property; (2) That person having dishonestly misappropriated or converted that property to his own use.",
+    "citations": ["Jaswantrai Manilal Akhaney v. State of Bombay AIR 1956 SC 575", "Dalip Kaur v. Jagnar Singh (2009) 14 SCC 696"],
+    "keywords": ["criminal breach of trust", "entrustment", "dominion over property", "misappropriation", "fiduciary duty", "405", "406", "316"]
+  },
+  {
+    "id": "IPC-463-468-BNS-336",
+    "statute": "Indian Penal Code (IPC) / Bharatiya Nyaya Sanhita (BNS)",
+    "section": "Section 463 & 468 IPC / Section 336 BNS",
+    "title": "Forgery and Forgery for purpose of cheating",
+    "content": "Whoever makes any false document or false electronic record or part of a document with intent to cause damage or injury, to the public or to any person, or to support any claim or title, or to cause any person to part with property, or to enter into any express or implied contract, commits forgery. Section 468 punishes forgery committed for the purpose of cheating with imprisonment up to 7 years and fine.",
+    "citations": ["Sheila Sebastian v. R. Jawaharaj (2018) 7 SCC 581", "Guru Bipin Singh v. Chongtham Manihar Singh (1996) 11 SCC 622"],
+    "keywords": ["forgery", "false document", "tampered record", "fake signature", "fraudulent document", "463", "468", "336"]
+  },
+  {
+    "id": "IPC-120B-BNS-61",
+    "statute": "Indian Penal Code (IPC) / Bharatiya Nyaya Sanhita (BNS)",
+    "section": "Section 120A & 120B IPC / Section 61 BNS",
+    "title": "Criminal Conspiracy",
+    "content": "When two or more persons agree to do, or cause to be done: (1) an illegal act, or (2) an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy. Meeting of minds is essential; mere knowledge or discussion without agreement to execute does not constitute conspiracy.",
+    "citations": ["State (NCT of Delhi) v. Navjot Sandhu (2005) 11 SCC 600", "Kehar Singh v. State (Delhi Administration) (1988) 3 SCC 609"],
+    "keywords": ["criminal conspiracy", "meeting of minds", "agreement", "co-conspirators", "common intention", "120B", "61"]
+  },
+  {
+    "id": "CRPC-438-BNSS-482",
+    "statute": "Code of Criminal Procedure (CrPC) / Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+    "section": "Section 438 CrPC / Section 482 BNSS",
+    "title": "Direction for grant of bail to person apprehending arrest (Anticipatory Bail)",
+    "content": "Where any person has reason to believe that he may be arrested on accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction that in the event of such arrest he shall be released on bail. Principles: (1) Genuine apprehension based on specific facts, not vague belief; (2) Factors: gravity of charge, role of applicant, antecedent criminal record, possibility of fleeing justice or tampering with witnesses.",
+    "citations": ["Gurbaksh Singh Sibbia v. State of Punjab (1980) 2 SCC 565", "Sushila Aggarwal v. State (NCT of Delhi) (2020) 5 SCC 1"],
+    "keywords": ["anticipatory bail", "pre-arrest bail", "non-bailable offence", "apprehension of arrest", "custodial interrogation", "438", "482"]
+  },
+  {
+    "id": "CRPC-482-BNSS-528",
+    "statute": "Code of Criminal Procedure (CrPC) / Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+    "section": "Section 482 CrPC / Section 528 BNSS",
+    "title": "Saving of Inherent Powers of High Court (Quashing of FIR / Proceedings)",
+    "content": "Nothing in this Code shall be deemed to limit or affect the inherent powers of the High Court to make such orders as may be necessary to give effect to any order under this Code, or to prevent abuse of the process of any Court or otherwise to secure the ends of justice. Grounds for quashing: (1) Allegations in FIR even if accepted in entirety do not disclose a cognizable offence; (2) Civil dispute maliciously cloaked as criminal prosecution.",
+    "citations": ["State of Haryana v. Bhajan Lal 1992 Supp (1) SCC 335", "Indian Oil Corporation v. NEPC India Ltd. (2006) 6 SCC 736"],
+    "keywords": ["quashing", "inherent powers", "abuse of process", "civil dispute cloaked as criminal", "Bhajan Lal", "482", "528"]
+  },
+  {
+    "id": "CRPC-154-BNSS-173",
+    "statute": "Code of Criminal Procedure (CrPC) / Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+    "section": "Section 154 CrPC / Section 173 BNSS",
+    "title": "Information in cognizable cases (First Information Report - FIR)",
+    "content": "Every information relating to the commission of a cognizable offence, if given orally to an officer in charge of a police station, shall be reduced to writing. Mandatory registration of FIR is required if information discloses commission of cognizable offence, without conducting preliminary enquiry.",
+    "citations": ["Lalita Kumari v. Government of Uttar Pradesh (2014) 2 SCC 1"],
+    "keywords": ["FIR", "first information report", "cognizable offence", "mandatory registration", "police station", "154", "173"]
+  },
+  {
+    "id": "IEA-65B-BSA-63",
+    "statute": "Indian Evidence Act (IEA) / Bharatiya Sakshya Adhiniyam (BSA)",
+    "section": "Section 65B Indian Evidence Act / Section 63 BSA",
+    "title": "Admissibility of electronic records and mandatory certificate",
+    "content": "Any information contained in an electronic record which is printed on a paper, stored, recorded or copied in optical or magnetic media produced by a computer shall be deemed to be also a document. Section 65B(4) / Section 63 BSA mandates a certificate identifying the electronic record and describing the manner in which it was produced, signed by a person occupying a responsible official position in relation to the operation of the relevant device. Secondary evidence of electronic records without 65B/63 certificate is inadmissible.",
+    "citations": ["Arjun Panditrao Khotkar v. Kailash Kushanrao Gorantyal (2020) 7 SCC 1", "Anvar P.V. v. P.K. Basheer (2014) 10 SCC 473"],
+    "keywords": ["electronic evidence", "section 65B", "certificate requirement", "whatsapp chats", "cctv footage", "email records", "admissibility", "65B", "63"]
+  },
+  {
+    "id": "IEA-101-105-BSA-104",
+    "statute": "Indian Evidence Act (IEA) / Bharatiya Sakshya Adhiniyam (BSA)",
+    "section": "Section 101 & 102 IEA / Section 104 BSA",
+    "title": "Burden of Proof in Criminal and Civil Matters",
+    "content": "Whoever desires any Court to give judgment as to any legal right or liability dependent on the existence of facts which he asserts, must prove that those facts exist. In criminal prosecutions, the burden of proving guilt beyond reasonable doubt rests squarely upon the prosecution and never shifts to the accused, except when a special statutory presumption arises or plea of alibi/general exception is raised.",
+    "citations": ["Sharad Birdhichand Sarda v. State of Maharashtra (1984) 4 SCC 116", "Kali Ram v. State of Himachal Pradesh (1973) 2 SCC 808"],
+    "keywords": ["burden of proof", "beyond reasonable doubt", "presumption of innocence", "standard of proof", "101", "102"]
+  },
+  {
+    "id": "CONTRACT-73-74",
+    "statute": "Indian Contract Act, 1872",
+    "section": "Section 73 & Section 74",
+    "title": "Compensation for loss or damage caused by breach of contract",
+    "content": "When a contract has been broken, the party who suffers by such breach is entitled to receive from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach. Remote and indirect loss is not recoverable. Section 74 provides for liquidated damages or penalty stipulations, requiring proof of reasonable compensation not exceeding the amount named.",
+    "citations": ["Hadley v. Baxendale (1854)", "Kailash Nath Associates v. DDA (2015) 4 SCC 136"],
+    "keywords": ["breach of contract", "damages", "liquidated damages", "penalty clause", "commercial loss", "section 73", "section 74"]
+  },
+  {
+    "id": "CONTRACT-56",
+    "statute": "Indian Contract Act, 1872",
+    "section": "Section 56",
+    "title": "Agreement to do impossible act and Doctrine of Frustration",
+    "content": "An agreement to do an act impossible in itself is void. A contract to do an act which, after the contract is made, becomes impossible, or, by reason of some event which the promisor could not prevent, unlawful, becomes void when the act becomes impossible or unlawful. Mere commercial hardship or onerousness does not constitute frustration.",
+    "citations": ["Satyabrata Ghose v. Mugneeram Bangur & Co. AIR 1954 SC 44", "Energy Watchdog v. CERC (2017) 14 SCC 80"],
+    "keywords": ["doctrine of frustration", "impossibility of performance", "force majeure", "void contract", "section 56"]
+  },
+  {
+    "id": "NI-138",
+    "statute": "Negotiable Instruments Act, 1881",
+    "section": "Section 138",
+    "title": "Dishonour of cheque for insufficiency, etc., of funds in the account",
+    "content": "Where any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another person from out of that account for the discharge, in whole or in part, of any debt or other liability, is returned by the bank unpaid. Prerequisites: (1) Cheque presented within validity period; (2) Statutory demand notice served in writing within 30 days of receipt of memo; (3) Drawer fails to pay within 15 days of receipt of notice.",
+    "citations": ["Dashrath Rupsingh Rathod v. State of Maharashtra (2014) 9 SCC 129", "Bir Singh v. Mukesh Kumar (2019) 4 SCC 197"],
+    "keywords": ["cheque bounce", "dishonour of cheque", "section 138", "statutory notice", "insufficiency of funds", "138"]
+  }
+]

@@ -1,0 +1,1 @@
+# LEXORA Backend Application
